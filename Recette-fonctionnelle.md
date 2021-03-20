@@ -67,7 +67,7 @@ Une fois que  tout les problèmes on été corrigés  suite à intégration de l
 
 Par rapport au cahier des charges donné  nous devons teste les principale fonctionnalité de notre application . Pour effectuer ces test nous avons élaboré  une stratégie  qui représente  les différents point essentiel d'une recette fonctionnelle.
 
-### PLAN 
+### Plan de maitre
 
 ###### 	Organisation 
 
