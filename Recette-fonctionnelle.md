@@ -53,7 +53,7 @@ Intégration de  vrai donnée  que pourrait contenir l'application une fois mise
 
 ##### L'exécution de test :
 
-Une fois que les précédents états on été effectuées  ( cahier des charges fourni , environnement de test  opérationnels et  de disposer des donné concret) on peut donc réaliser les tests fonctionnels
+Une fois que les précédents états on été effectuées  ( cahier des charges fourni , environnement de test  opérationnels et que nous  disposons de donné concret) on peut donc réaliser les tests fonctionnels
 
 ##### (VABF et VSR):
 
